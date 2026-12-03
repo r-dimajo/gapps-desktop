@@ -5,7 +5,7 @@
 **Unofficial** lightweight, multi-tab desktop client for Google Workspace applications on Linux desktop environments.
 
 > GApps is an independent open-source project. It is not affiliated with, endorsed or sponsored by Google LLC.
-> Google, Gmail, Google Chat, Google Calendar, Google Drive, Google Docs, Google Sheets, Google Slides, Google Meet,
+> Google, Gmail, Google Chat, Google Groups, Google Calendar, Google Drive, Google Docs, Google Sheets, Google Slides, Google Meet,
 > Gemini, Google Keep, Google Tasks, Google Translate and Google Workspace are trademarks of Google LLC.
 > GApps does not bundle Google logos: service icons are loaded at runtime from Google's own servers, like a browser does.
 
@@ -17,6 +17,7 @@ Built on Electron, tailored specifically for Linux Wayland and X11 sessions (GNO
 
 - **Gmail**
 - **Google Chat**
+- **Google Groups**
 - **Google Calendar**
 - **Google Drive**
 - **Google Docs**
